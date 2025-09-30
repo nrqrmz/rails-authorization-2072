@@ -153,9 +153,6 @@ GEM
       pp (>= 0.6.0)
       rdoc (>= 4.0.0)
       reline (>= 0.4.2)
-    jbuilder (2.14.1)
-      actionview (>= 7.0.0)
-      activesupport (>= 7.0.0)
     logger (1.7.0)
     loofah (2.24.1)
       crass (~> 1.0.2)
@@ -215,6 +212,8 @@ GEM
     public_suffix (6.0.2)
     puma (7.0.4)
       nio4r (~> 2.0)
+    pundit (2.5.0)
+      activesupport (>= 3.0.0)
     racc (1.8.1)
     rack (3.2.1)
     rack-session (2.1.1)
@@ -337,9 +336,9 @@ DEPENDENCIES
   dotenv-rails
   font-awesome-sass (~> 6.1)
   importmap-rails
-  jbuilder
   pg (~> 1.1)
   puma (>= 5.0)
+  pundit
   rails (~> 7.1.5, >= 7.1.5.2)
   sassc-rails
   selenium-webdriver
